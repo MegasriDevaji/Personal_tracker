@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Tracker App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Personal Tracker App</h1>
+  <div id="mainMenu">
+    <button onclick="showPage('birthdayPage')">Birthday</button>
+    <button onclick="showPage('periodPage')">Periods</button>
+    <button onclick="showPage('todoPage')">To Do List</button>
+  </div>
+
+  <!-- Birthday Page -->
+  <div id="birthdayPage" class="page hidden">
+    <h2>Birthday Reminder</h2>
+    <input type="text" id="bname" placeholder="Whose Birthday?" />
+    <input type="date" id="bdate" />
+    <button onclick="saveBirthday()">Save</button>
+    <table id="birthdayTable"></table>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <!-- Period Page -->
+  <div id="periodPage" class="page hidden">
+    <h2>Periods Tracker</h2>
+    <input type="text" id="pdate" placeholder="Enter Month and Date" />
+    <button onclick="savePeriod()">Save</button>
+    <table id="periodTable"></table>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <!-- To Do Page -->
+  <div id="todoPage" class="page hidden">
+    <h2>To Do List</h2>
+    <input type="text" id="task" placeholder="Enter Exercise" />
+    <button onclick="saveTask()">Save</button>
+    <table id="taskTable"></table>
+    <button onclick="goBack()">⬅ Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

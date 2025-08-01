@@ -1,0 +1,24 @@
+---------------------------------------------------
+Here are the ownership and the certification details
+of the Personal Tracker 1.0
+---------------------------------------------------
+
+app_name - 						Personal Tracker
+app_alias - 					personaltracker
+app_author_name - 				My Company
+app_author_organizational - 	My Company
+app_author_organization - 		My Company
+app_author_locality - 			My Company
+app_author_state - 				Tamil Nadu
+app_author_country - 			India
+app_password - 					HZpoFLGQggl0
+app_versionName - 				versionName "1.0"
+app_versionCode - 				100
+
+---------------------------------------------------
+The certification was created by WebIntoApp.com at
+the Tuesday 29th of July 2025 01:51:04 PM
+
+https://webintoapp.com
+---------------------------------------------------
+
